@@ -20,6 +20,8 @@ This project explores music streaming habits and listener behaviour using Databr
 - Original columns: 15
 - Columns after feature engineering: 17
 
+- - Dataset Source: [Kaggle – Music Streaming Habits 2026](https://www.kaggle.com/datasets/uditjain13/music-streaming-habits-2026)
+
 The dataset contains information about listener demographics, streaming platforms, music genres, subscription types and listening habits.
 
 ## Technologies Used
