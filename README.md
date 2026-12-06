@@ -63,6 +63,12 @@ PySpark and Pandas were used to perform descriptive statistical analysis, artist
 
 An interactive dashboard was created using the built-in Databricks visualization tools.
 
+### Live Interactive Dashboard
+
+[View Music Streaming Analytics Dashboard 2026](https://dbc-73ce36ba-4335.cloud.databricks.com/dashboardsv3/01f1ef88c126137ba6bd0d483b46c561/published?o=7474649876340634)
+
+Note: Databricks access permissions are required to view the interactive dashboard.
+
 The dashboard includes:
 
 - Total Listeners
